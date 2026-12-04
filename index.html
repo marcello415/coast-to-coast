@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coast to Coast · Marcello &amp; Veronika</title>
+<meta name="description" content="Our wedding movie. Cabo San Lucas, June 1, 2024. #maronika">
+<meta property="og:title" content="Coast to Coast">
+<meta property="og:description" content="Our wedding movie. Cabo San Lucas, June 1, 2024.">
+<meta property="og:image" content="hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --gold:#f2c46d; --ink:#0b0b0c; --paper:#f5f1ea; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--ink); color:var(--paper); font-family:Inter, system-ui, sans-serif; line-height:1.5; }
+  a { color:inherit; }
+
+  /* HERO */
+  .hero { position:relative; min-height:100svh; display:flex; align-items:flex-end; overflow:hidden; }
+  .hero img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:40% 60%;
+              animation:push 18s ease-out forwards; }
+  @keyframes push { from { transform:scale(1.08); } to { transform:scale(1); } }
+  .hero::after { content:""; position:absolute; inset:0;
+                 background:linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,0) 35%, rgba(0,0,0,.55) 70%, rgba(11,11,12,1) 100%); }
+  .bars { position:absolute; left:0; right:0; height:6vh; background:#000; z-index:2; }
+  .bars.top { top:0; } .bars.bot { bottom:0; height:0; }
+  .hero-inner { position:relative; z-index:3; width:100%; max-width:1200px; margin:0 auto; padding:0 6vw 10vh; }
+  @media (min-width: 900px) and (min-aspect-ratio: 4/3) {
+    .hero { align-items:flex-start; }
+    .hero img { object-position:15% 60%; }
+    .hero::after { background:linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.1) 45%, rgba(0,0,0,0) 70%, rgba(11,11,12,.9) 100%); }
+    .hero-inner { margin:0; padding:8vh 0 0 5vw; max-width:none; }
+    h1 { font-size:clamp(3.5rem, 7vw, 7.5rem); }
+  }
+  .eyebrow { font-weight:800; letter-spacing:.32em; text-transform:uppercase; font-size:.8rem; color:var(--gold); }
+  h1 { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase;
+       font-size:clamp(4rem, 14vw, 11rem); line-height:.88; letter-spacing:.01em; margin:.2em 0 .15em; }
+  .tagline { font-size:clamp(1.1rem, 2.2vw, 1.5rem); max-width:36ch; opacity:.92; }
+  .ctas { display:flex; flex-wrap:wrap; gap:14px; margin-top:32px; }
+  .btn { display:inline-flex; align-items:center; gap:12px; border:0; cursor:pointer; font:800 1rem Inter, sans-serif;
+         letter-spacing:.12em; text-transform:uppercase; padding:18px 30px; border-radius:999px; text-decoration:none; }
+  .btn.primary { background:var(--paper); color:var(--ink); }
+  .btn.primary:hover { background:var(--gold); }
+  .btn.ghost { background:rgba(255,255,255,.08); color:var(--paper); border:1px solid rgba(255,255,255,.35); backdrop-filter:blur(6px); }
+  .btn.ghost:hover { border-color:var(--gold); color:var(--gold); }
+  .tri { width:0; height:0; border-left:12px solid currentColor; border-top:8px solid transparent; border-bottom:8px solid transparent; }
+  .caption { position:absolute; z-index:3; right:3vw; bottom:3vh; font-size:.75rem; opacity:.6; }
+
+  /* BILLING BLOCK */
+  .billing { text-align:center; padding:56px 6vw 24px; font-family:Anton, Impact, sans-serif; text-transform:uppercase;
+             letter-spacing:.08em; color:rgba(245,241,234,.55); font-size:clamp(.85rem, 1.6vw, 1.05rem); line-height:1.6; }
+  .billing b { color:var(--paper); font-weight:400; }
+  .stamp { display:inline-block; margin-top:18px; border:2px solid var(--gold); color:var(--gold); padding:6px 16px;
+           font-family:Inter, sans-serif; font-weight:800; letter-spacing:.3em; font-size:.75rem; }
+
+  section { max-width:1200px; margin:0 auto; padding:80px 6vw; }
+  h2 { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(2.4rem, 6vw, 4rem); line-height:1; margin-bottom:16px; }
+  .lede { font-size:1.15rem; max-width:60ch; opacity:.85; margin-bottom:36px; }
+
+  /* SHORT */
+  .short video { width:100%; border-radius:14px; display:block; background:#000; box-shadow:0 30px 80px rgba(0,0,0,.6); }
+
+  /* MUSIC */
+  .lists { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:22px; }
+  .card { background:#151517; border:1px solid #232326; border-radius:16px; padding:22px; display:flex; flex-direction:column; gap:16px; }
+  .card h3 { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase; font-size:1.6rem; line-height:1.05; }
+  .card .when { color:var(--gold); font-weight:800; font-size:.72rem; letter-spacing:.25em; text-transform:uppercase; }
+  .card ol { list-style:none; counter-reset:t; font-size:.92rem; }
+  .card li { counter-increment:t; display:flex; gap:12px; padding:7px 0; border-top:1px solid #232326; }
+  .card li::before { content:counter(t, decimal-leading-zero); color:rgba(245,241,234,.4); font-variant-numeric:tabular-nums; }
+  .card li span { opacity:.55; }
+  .card iframe { border:0; border-radius:12px; width:100%; height:152px; }
+
+  footer { text-align:center; padding:90px 6vw 70px; border-top:1px solid #1d1d20; }
+  footer .tag { font-family:Anton, Impact, sans-serif; font-size:clamp(2.6rem, 9vw, 6rem); text-transform:uppercase; color:var(--gold); line-height:1; }
+  footer p { opacity:.6; margin-top:14px; }
+
+  @media (prefers-reduced-motion: reduce) { .hero img { animation:none; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="hero.jpg" alt="Veronika and Marcello under the arch on the lawn in Cabo, with her sister down on the grass behind them">
+  <div class="bars top"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">Cabo San Lucas · June 1, 2024</div>
+    <h1>Coast<br>to Coast</h1>
+    <p class="tagline">For all the days along the way.</p>
+    <div class="ctas">
+      <button class="btn primary" id="watch"><span class="tri"></span>Watch the film</button>
+      <a class="btn ghost" href="#short">Watch the short</a>
+    </div>
+  </div>
+  <div class="caption">Yes, that's her sister on the grass.</div>
+</header>
+
+<div class="billing">
+  <b>Marcello</b> &amp; <b>Veronika</b> in &nbsp;<b>Coast to Coast</b><br>
+  with everybody who got on a plane for us<br>
+  shot in Cabo San Lucas &nbsp;·&nbsp; it started at Coachella<br>
+  <span class="stamp">NOW PLAYING · 28 MIN</span>
+</div>
+
+<section>
+  <h2>The story</h2>
+  <p class="lede">We met at Coachella. On June 1, 2024 we got married on the beach in Cabo with our favorite people around us, and our friends filmed pretty much all of it. This is that week: the trip down, the night before, the ceremony, and a party that went way too late.</p>
+</section>
+
+<section class="short" id="short">
+  <h2>The short</h2>
+  <p class="lede">Thirty seconds. Grove St. Party. Turn it up.</p>
+  <video src="short.mp4" poster="short_poster.jpg" controls playsinline preload="none"></video>
+</section>
+
+<section id="music">
+  <h2>The soundtrack</h2>
+  <p class="lede">These are the real playlists from the trip. Hit play and pretend you're on the beach.</p>
+  <div class="lists">
+    <div class="card">
+      <div class="when">Days on the beach</div>
+      <h3>Mira las Mirandas<br>Los Cabo Beach 2024</h3>
+      <ol>
+        <li>Guatemala <span>Swae Lee, Slim Jxmmi, Rae Sremmurd</span></li>
+        <li>I Believe In Love Again <span>Peggy Gou, Lenny Kravitz</span></li>
+        <li>Essence <span>Wizkid ft. Tems</span></li>
+        <li>Energy <span>NEIL FRANCES ft. DRAMA</span></li>
+        <li>Tanisha (Pump That) <span>Rae Sremmurd</span></li>
+      </ol>
+      <iframe src="https://open.spotify.com/embed/playlist/4FlNYRTzQr72mARXhl2z6A?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Los Cabo Beach 2024 on Spotify"></iframe>
+    </div>
+    <div class="card">
+      <div class="when">Wedding dinner</div>
+      <h3>Mira las Mirandas<br>Wedding Dinner 2024</h3>
+      <ol>
+        <li>Walking On A Dream <span>Empire of the Sun</span></li>
+        <li>Lovely Day <span>Bill Withers</span></li>
+        <li>Music Sounds Better With You <span>Stardust</span></li>
+        <li>Ocean Drive <span>Duke Dumont</span></li>
+        <li>Got To Be Real <span>Cheryl Lynn</span></li>
+      </ol>
+      <iframe src="https://open.spotify.com/embed/playlist/1xdPwuBL0OH0O7Y7R8CaPL?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Wedding Dinner 2024 on Spotify"></iframe>
+    </div>
+    <div class="card">
+      <div class="when">The reception</div>
+      <h3>Mira las Mirandas<br>Reception</h3>
+      <ol>
+        <li>Big Tymin' <span>Nef The Pharaoh</span></li>
+        <li>She Neva Seen <span>Mac Dre</span></li>
+        <li>Blow the Whistle <span>Too $hort</span></li>
+        <li>September <span>Earth, Wind &amp; Fire</span></li>
+        <li>Suavemente <span>Elvis Crespo</span></li>
+      </ol>
+      <iframe src="https://open.spotify.com/embed/playlist/1e3TpF1it0zRjwnHQZniyt?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Reception on Spotify"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="tag">#maronika</div>
+  <p>Marcello &amp; Veronika · Cabo San Lucas · June 1, 2024</p>
+</footer>
+
+<script>
+  // Paste the YouTube video ID here once the film is uploaded (the part after watch?v=)
+  const YOUTUBE_ID = "YOUTUBE_ID_HERE";
+  document.getElementById('watch').addEventListener('click', () => {
+    if (YOUTUBE_ID === "YOUTUBE_ID_HERE") { alert("The film goes live here soon."); return; }
+    const url = `https://www.youtube.com/embed/${YOUTUBE_ID}?autoplay=1&rel=0&modestbranding=1&playsinline=0`;
+    const w = window.open(url, '_blank', `width=${screen.availWidth},height=${screen.availHeight},left=0,top=0`);
+    if (!w) location.href = `https://www.youtube.com/watch?v=${YOUTUBE_ID}`;
+  });
+</script>
+</body>
+</html>
