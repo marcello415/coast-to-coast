@@ -7,7 +7,7 @@
 <meta name="description" content="Our wedding movie, Cabo San Lucas, June 1, 2024 #maronika">
 <meta property="og:title" content="Coast to Coast">
 <meta property="og:description" content="Our wedding movie. Cabo San Lucas, June 1, 2024.">
-<meta property="og:image" content="https://marcello415.github.io/coast-to-coast/reveal.jpg">
+<meta property="og:image" content="https://marcello415.github.io/coast-to-coast/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -30,12 +30,11 @@
   .hero-inner { position:relative; z-index:3; width:100%; max-width:1200px; margin:0 auto; padding:0 6vw 10vh; }
   @media (min-width: 900px) and (min-aspect-ratio: 4/3) {
     .hero { align-items:flex-start; }
-    .hero img { object-position:15% 60%; }
-    .hero::after { background:linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.1) 45%, rgba(0,0,0,0) 70%, rgba(11,11,12,.9) 100%); }
-    .hero-inner { margin:0; padding:5vh 0 0 5vw; max-width:none; }
-    .hero h1 { font-size:clamp(3rem, 5.6vw, 6.5rem); white-space:nowrap; }
-    .hero h1 br { display:none; }
-    .hero .ctas { margin-top:18px; }
+    .hero img { object-position:50% 55%; }
+    .hero::after { background:linear-gradient(90deg, rgba(0,0,0,.72) 0%, rgba(0,0,0,.45) 32%, rgba(0,0,0,0) 55%), linear-gradient(180deg, rgba(0,0,0,0) 70%, rgba(11,11,12,.9) 100%); }
+    .hero-inner { margin:0; padding:8vh 0 0 5vw; max-width:none; }
+    h1 { font-size:clamp(3rem, 5.2vw, 6rem); }
+    .hero img { object-position:70% 55%; }
   }
   .eyebrow { font-weight:800; letter-spacing:.32em; text-transform:uppercase; font-size:.8rem; color:var(--gold); }
   h1 { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase;
@@ -90,8 +89,8 @@
   /* Phones and tall screens: show the whole photo (couple + sister) uncropped, text underneath */
   @media (max-width: 899px), (max-aspect-ratio: 1/1) {
     .hero { display:block; min-height:0; }
-    .hero img { position:relative; inset:auto; display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; object-position:50% 50%; animation:none; }
-    .hero::after { inset:auto; left:0; right:0; top:calc(100vw * 9 / 16 - 60px); height:60px; background:linear-gradient(180deg, rgba(11,11,12,0), rgba(11,11,12,1)); }
+    .hero img { position:relative; inset:auto; display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; object-position:50% 50%; animation:none; }
+    .hero::after { inset:auto; left:0; right:0; top:calc(100vw * 2 / 3 - 60px); height:60px; background:linear-gradient(180deg, rgba(11,11,12,0), rgba(11,11,12,1)); }
     .bars { display:none; }
     .hero-inner { padding:22px 6vw 34px; }
     .caption { position:static; display:block; text-align:right; padding:6px 4vw 0; }
@@ -108,12 +107,11 @@
 <body>
 
 <header class="hero">
-  <img src="reveal.jpg" alt="Veronika and Marcello under the arch on the lawn in Cabo, with her sister down on the grass behind them">
-  <div class="caption">Yes, that's her sister on the grass.</div>
+  <img src="hero.jpg" alt="Veronika and Marcello under the arch on the lawn in Cabo, her veil blowing in the wind">
   <div class="bars top"></div>
   <div class="hero-inner">
     <div class="eyebrow">Watch party on Zoom</div>
-    <h1>Coast <br>to Coast</h1>
+    <h1>Coast<br>to Coast</h1>
     <p class="when">Sunday, December 13 at 10 AM PST</p>
     <p class="tagline">Come watch our wedding movie with us.</p>
     <div class="ctas">
