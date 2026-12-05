@@ -38,7 +38,9 @@
   .eyebrow { font-weight:800; letter-spacing:.32em; text-transform:uppercase; font-size:.8rem; color:var(--gold); }
   h1 { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase;
        font-size:clamp(4rem, 14vw, 11rem); line-height:.88; letter-spacing:.01em; margin:.2em 0 .15em; }
-  .tagline { font-size:clamp(1.1rem, 2.2vw, 1.5rem); max-width:36ch; opacity:.92; }
+  .when { font-family:Anton, Impact, sans-serif; text-transform:uppercase; font-size:clamp(1.5rem, 3.2vw, 2.4rem); color:var(--gold); line-height:1.1; margin-bottom:8px; text-shadow:0 2px 14px rgba(0,0,0,.85); }
+  .party { text-align:left; }
+  .tagline { text-shadow:0 2px 12px rgba(0,0,0,.7); font-size:clamp(1.1rem, 2.2vw, 1.5rem); max-width:36ch; opacity:.92; }
   .ctas { display:flex; flex-wrap:wrap; gap:14px; margin-top:32px; }
   .btn { display:inline-flex; align-items:center; gap:12px; border:0; cursor:pointer; font:800 1rem Inter, sans-serif;
          letter-spacing:.12em; text-transform:uppercase; padding:18px 30px; border-radius:999px; text-decoration:none; }
@@ -87,12 +89,13 @@
   <img src="hero.jpg" alt="Veronika and Marcello under the arch on the lawn in Cabo, with her sister down on the grass behind them">
   <div class="bars top"></div>
   <div class="hero-inner">
-    <div class="eyebrow">Cabo San Lucas, June 1, 2024</div>
+    <div class="eyebrow">Watch party on Zoom</div>
     <h1>Coast<br>to Coast</h1>
-    <p class="tagline">For all the days along the way.</p>
+    <p class="when">Sunday, December 13 at 10 AM Pacific</p>
+    <p class="tagline">Come watch our wedding movie with us. We're calling it Church.</p>
     <div class="ctas">
-      <button class="btn primary" id="watch"><span class="tri"></span>Watch the film</button>
-      <a class="btn ghost" href="#short">Watch the short</a>
+      <a class="btn primary" href="https://us05web.zoom.us/j/81576243087?pwd=Sa5S8Hm54blmC7hazVuNry7Llq8YFJ.1" target="_blank" rel="noopener"><span class="tri"></span>Join on Zoom</a>
+      <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Coast%20to%20Coast%20watch%20party%20(Church)&amp;dates=20261213T180000Z/20261213T190000Z&amp;details=Watch%20Marcello%20and%20Veronika's%20wedding%20movie%20together%20on%20Zoom.%20Join%20here%3A%20https%3A%2F%2Fmarcello415.github.io%2Fcoast-to-coast%2F&amp;location=Zoom" target="_blank" rel="noopener">Add to calendar</a>
     </div>
   </div>
   <div class="caption">Yes, that's her sister on the grass.</div>
@@ -103,8 +106,18 @@
   with everybody who got on a plane for us<br>
   shot in Cabo San Lucas<br>
   it all started at Coachella<br>
-  <span class="stamp">NOW PLAYING</span>
+  <span class="stamp">PREMIERES DECEMBER 13</span>
 </div>
+
+<section id="party" class="party">
+  <h2>Church</h2>
+  <p class="lede">Sunday, December 13 at 10 AM Pacific, which is 1 PM Eastern. We'll press play together on Zoom, so grab a coffee or a mimosa and come hang out with us for half an hour. Can't make it? Check back here after.</p>
+  <div class="ctas">
+    <a class="btn primary" href="https://us05web.zoom.us/j/81576243087?pwd=Sa5S8Hm54blmC7hazVuNry7Llq8YFJ.1" target="_blank" rel="noopener"><span class="tri"></span>Join on Zoom</a>
+    <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Coast%20to%20Coast%20watch%20party%20(Church)&amp;dates=20261213T180000Z/20261213T190000Z&amp;details=Watch%20Marcello%20and%20Veronika's%20wedding%20movie%20together%20on%20Zoom.%20Join%20here%3A%20https%3A%2F%2Fmarcello415.github.io%2Fcoast-to-coast%2F&amp;location=Zoom" target="_blank" rel="noopener">Add to calendar</a>
+    <button class="btn ghost" id="watch">Watch the film</button>
+  </div>
+</section>
 
 <section>
   <h2>The story</h2>
@@ -161,6 +174,7 @@
 </section>
 
 <footer>
+  <p class="tagline" style="margin:0 auto 18px">For all the days along the way.</p>
   <div class="tag">#maronika</div>
   <p>Marcello and Veronika, Cabo San Lucas, June 1, 2024</p>
 </footer>
@@ -169,7 +183,7 @@
   // Paste the YouTube video ID here once the film is uploaded (the part after watch?v=)
   const YOUTUBE_ID = "YOUTUBE_ID_HERE";
   document.getElementById('watch').addEventListener('click', () => {
-    if (YOUTUBE_ID === "YOUTUBE_ID_HERE") { alert("The film goes live here soon."); return; }
+    if (YOUTUBE_ID === "YOUTUBE_ID_HERE") { alert("The movie premieres at the watch party on Sunday, December 13. See you there."); return; }
     const url = `https://www.youtube.com/embed/${YOUTUBE_ID}?autoplay=1&rel=0&modestbranding=1&playsinline=0`;
     const w = window.open(url, '_blank', `width=${screen.availWidth},height=${screen.availHeight},left=0,top=0`);
     if (!w) location.href = `https://www.youtube.com/watch?v=${YOUTUBE_ID}`;
