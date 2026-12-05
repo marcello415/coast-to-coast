@@ -116,11 +116,11 @@
   <div class="hero-inner">
     <div class="eyebrow">Watch party on Zoom</div>
     <h1>Coast<br>to Coast</h1>
-    <p class="when">Sunday, December 13 at 10 AM PST</p>
+    <p class="when">Sunday, December 20 at 10 AM PST</p>
     <p class="tagline">Come watch our wedding movie with us.</p>
     <div class="ctas">
       <a class="btn primary" href="https://us05web.zoom.us/j/81576243087?pwd=Sa5S8Hm54blmC7hazVuNry7Llq8YFJ.1" target="_blank" rel="noopener"><span class="tri"></span>Join on Zoom</a>
-      <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Coast%20to%20Coast%20Watch%20Party&amp;dates=20261213T180000Z/20261213T190000Z&amp;details=Watch%20Marcello%20and%20Veronika's%20wedding%20movie%20together%20on%20Zoom.%20Join%20here%3A%20https%3A%2F%2Fmarcello415.github.io%2Fcoast-to-coast%2F&amp;location=Zoom" target="_blank" rel="noopener">Add to calendar</a>
+      <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Coast%20to%20Coast%20Watch%20Party&amp;dates=20261220T180000Z/20261220T190000Z&amp;details=Watch%20Marcello%20and%20Veronika's%20wedding%20movie%20together%20on%20Zoom.%20Join%20here%3A%20https%3A%2F%2Fmarcello415.github.io%2Fcoast-to-coast%2F&amp;location=Zoom" target="_blank" rel="noopener">Add to calendar</a>
     </div>
   </div>
 </header>
@@ -130,15 +130,15 @@
   with everybody who got on a plane for us<br>
   shot in Cabo San Lucas<br>
   it all started at Coachella<br>
-  <span class="stamp">PREMIERES DECEMBER 13</span>
+  <span class="stamp">PREMIERES DECEMBER 20</span>
 </div>
 
 <section id="party" class="party">
   <h2>Watch party</h2>
-  <p class="lede">Sunday, December 13 at 10 AM PST, which is 1 PM EST. We'll press play together on Zoom, so grab a coffee or a mimosa and come hang out with us for half an hour. Can't make it? Check back here after.</p>
+  <p class="lede">Sunday, December 20 at 10 AM PST, which is 1 PM EST. We'll press play together on Zoom, so grab a coffee or a mimosa and come hang out with us for half an hour. Can't make it? Check back here after.</p>
   <div class="ctas">
     <a class="btn primary" href="https://us05web.zoom.us/j/81576243087?pwd=Sa5S8Hm54blmC7hazVuNry7Llq8YFJ.1" target="_blank" rel="noopener"><span class="tri"></span>Join on Zoom</a>
-    <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Coast%20to%20Coast%20Watch%20Party&amp;dates=20261213T180000Z/20261213T190000Z&amp;details=Watch%20Marcello%20and%20Veronika's%20wedding%20movie%20together%20on%20Zoom.%20Join%20here%3A%20https%3A%2F%2Fmarcello415.github.io%2Fcoast-to-coast%2F&amp;location=Zoom" target="_blank" rel="noopener">Add to calendar</a>
+    <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Coast%20to%20Coast%20Watch%20Party&amp;dates=20261220T180000Z/20261220T190000Z&amp;details=Watch%20Marcello%20and%20Veronika's%20wedding%20movie%20together%20on%20Zoom.%20Join%20here%3A%20https%3A%2F%2Fmarcello415.github.io%2Fcoast-to-coast%2F&amp;location=Zoom" target="_blank" rel="noopener">Add to calendar</a>
     <button class="btn ghost" id="watch">Watch the film</button>
   </div>
 </section>
@@ -218,12 +218,12 @@
     const f = player.querySelector('iframe'); if (f) f.remove();
     player.hidden = true; document.body.style.overflow = '';
   }
-  // The film unlocks at the premiere: Sunday, December 13, 2026 at 10 AM PST (18:00 UTC)
-  const PREMIERE = Date.parse('2026-12-13T18:00:00Z');
+  // The film unlocks at the premiere: Sunday, December 20, 2026 at 10 AM PST (18:00 UTC)
+  const PREMIERE = Date.parse('2026-12-20T18:00:00Z');
   const watchBtn = document.getElementById('watch');
   function setWatchLabel() {
     const open = Date.now() >= PREMIERE;
-    watchBtn.textContent = open ? 'Watch the film' : 'Film unlocks Dec 13, 10 AM PST';
+    watchBtn.textContent = open ? 'Watch the film' : 'Film unlocks Dec 20, 10 AM PST';
     watchBtn.classList.toggle('locked', !open);
     return open;
   }
