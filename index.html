@@ -80,6 +80,17 @@
   footer .tag { font-family:Anton, Impact, sans-serif; font-size:clamp(2.6rem, 9vw, 6rem); text-transform:uppercase; color:var(--gold); line-height:1; }
   footer p { opacity:.6; margin-top:14px; }
 
+
+  /* Phones and tall screens: show the whole photo (couple + sister) uncropped, text underneath */
+  @media (max-width: 899px), (max-aspect-ratio: 1/1) {
+    .hero { display:block; min-height:0; }
+    .hero img { position:relative; inset:auto; display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; object-position:50% 50%; animation:none; }
+    .hero::after { inset:auto; left:0; right:0; top:calc(100vw * 9 / 16 - 60px); height:60px; background:linear-gradient(180deg, rgba(11,11,12,0), rgba(11,11,12,1)); }
+    .bars { display:none; }
+    .hero-inner { padding:22px 6vw 34px; }
+    .caption { position:static; display:block; text-align:right; padding:6px 4vw 0; }
+    h1 { font-size:clamp(3.4rem, 17vw, 6rem); }
+  }
   @media (prefers-reduced-motion: reduce) { .hero img { animation:none; } }
 </style>
 </head>
@@ -87,6 +98,7 @@
 
 <header class="hero">
   <img src="hero.jpg" alt="Veronika and Marcello under the arch on the lawn in Cabo, with her sister down on the grass behind them">
+  <div class="caption">Yes, that's her sister on the grass.</div>
   <div class="bars top"></div>
   <div class="hero-inner">
     <div class="eyebrow">Watch party on Zoom</div>
@@ -98,7 +110,6 @@
       <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Coast%20to%20Coast%20watch%20party%20(Church)&amp;dates=20261213T180000Z/20261213T190000Z&amp;details=Watch%20Marcello%20and%20Veronika's%20wedding%20movie%20together%20on%20Zoom.%20Join%20here%3A%20https%3A%2F%2Fmarcello415.github.io%2Fcoast-to-coast%2F&amp;location=Zoom" target="_blank" rel="noopener">Add to calendar</a>
     </div>
   </div>
-  <div class="caption">Yes, that's her sister on the grass.</div>
 </header>
 
 <div class="billing">
